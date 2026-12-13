@@ -10,7 +10,7 @@ export const services: Service[] = [
     num: "01",
     title: "Full detail",
     desc: "Inside and out, cars to 4WDs",
-    price: "$180 / $200",
+    price: "$220 / $240",
   },
   {
     num: "02",
@@ -113,8 +113,8 @@ export const servicePackages: ServicePackage[] = [
   {
     name: "Full Detail",
     tagline: "Complete care. Inside & out.",
-    carPrice: "$180",
-    suvPrice: "$200",
+    carPrice: "$220",
+    suvPrice: "$240",
     exterior: [
       "Full hand wash",
       "Wheel & tyre deep clean",
